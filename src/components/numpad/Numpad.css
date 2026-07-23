@@ -1,0 +1,15 @@
+.Numpad {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+    --numpad-height: 12;
+    height: calc(var(--numpad-height) * 1cqmin);
+    width: 100%;
+    max-height: calc(var(--numpad-height) * 0.7cqh);
+    max-width: 70cqh;
+
+    gap: 0.5%;
+    container-type: size;
+}

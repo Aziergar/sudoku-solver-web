@@ -1,0 +1,70 @@
+.Theme-Switcher {
+    position: relative;
+    width: 100cqw;
+    height: 40cqw;
+    background-color: var(--primary2);
+    border-radius: 25cqw;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    container-type: size;
+}
+
+.Theme-Icon {
+    position: relative;
+    height: 50cqh;
+    width: 50cqh;
+
+    background-color: var(--text);
+}
+
+.Theme-Icon:first-of-type {
+    margin-left: 17cqw;
+}
+
+.Theme-Icon:nth-of-type(2) {
+    margin-right: 18cqw;
+}
+
+.Dark-Theme-Icon {
+    height: 40cqh;
+    width: 40cqh;
+}
+
+.Theme-Sliding-Window {
+    position: absolute;
+    margin: 5cqw;
+    left: 0;
+    width: 45cqw;
+    height: calc(100cqh - 10cqw);
+
+    border-radius: 25cqw;
+
+    background-color: var(--text);
+    opacity: 0.2;
+}
+
+.Theme-Sliding-Window-Transition {
+    transition: left 0.2s, transform 0.1s;
+}
+
+.Dark-Mode .Theme-Sliding-Window {
+    left: 45cqw;
+}
+
+@media (prefers-color-scheme: dark) {
+    .Theme-Sliding-Window {
+        left: 45cqw;
+    }
+}
+
+.Light-Mode .Theme-Sliding-Window {
+    left: 0;
+}
+
+.Theme-Switcher:hover>.Theme-Sliding-Window {
+    transform: scale(0.9);
+}

@@ -1,0 +1,8 @@
+.Table {
+    gap: 2cqw;
+    width: 100cqmin;
+    height: 100cqmin;
+
+    max-width: 70cqh;
+    max-height: 70cqh;
+}

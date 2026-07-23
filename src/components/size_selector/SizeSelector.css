@@ -1,0 +1,52 @@
+.Size-Selector-Container {
+    width: 100cqw;
+    height: 40cqw;
+
+    container-type: size;
+    position: relative;
+}
+
+.Size-Selector {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: var(--primary2);
+    color: var(--text);
+    border-radius: 20cqw;
+
+    padding-left: 15%;
+    line-height: 100cqh;
+    font-size: 65cqh;
+
+    user-select: none;
+    border: none;
+    outline-width: 0;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    appearance: none; 
+}
+
+.Size-Selector-Container::after {
+    content: "▼";
+
+    line-height: 100cqh;
+    font-size: 40cqh;
+    position: absolute;
+    right: 10%;
+
+    pointer-events: none;
+
+    transform: scaleY(0.65);
+    transition: rotate 0.2s;
+}
+
+.Size-Selector:open {
+    border-radius: 20cqw 20cqw 0 0;
+}
+
+.Size-Selector-Container:has(.Size-Selector:open)::after {
+    rotate: 180deg;
+}

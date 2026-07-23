@@ -1,0 +1,9 @@
+.Cell {
+    container-type: size;
+    background-color: var(--primary2);
+}
+
+.Value {
+    font-size: 80cqh;
+    line-height: 100cqh;
+}
